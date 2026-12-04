@@ -11,7 +11,7 @@
 
   <style>
     :root {
-      --bg-dark: #0a0907;
+      --bg-black: #000000;
       --bg-card: #16130e;
       --bg-card-hover: #211c13;
       --gold: #d4af37;
@@ -29,9 +29,7 @@
 
     body {
       font-family: 'Inter', sans-serif;
-      background:
-        radial-gradient(circle at 50% 10%, rgba(212, 175, 55, 0.16) 0%, transparent 48%),
-        linear-gradient(160deg, #070605 0%, var(--bg-dark) 55%, #120f0a 100%);
+      background: var(--bg-black);
       color: var(--text-primary);
       min-height: 100vh;
       display: flex;
@@ -46,9 +44,9 @@
       text-align: center;
       padding: 32px 22px;
       border-radius: 24px;
-      background: rgba(18, 15, 11, 0.85);
+      background: #090806;
       border: 1px solid var(--border-color);
-      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.8);
     }
 
     .avatar-wrapper {
@@ -58,7 +56,7 @@
       border-radius: 50%;
       padding: 3.5px;
       background: linear-gradient(135deg, var(--gold-bright), var(--gold), #785a14);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 18px rgba(212, 175, 55, 0.2);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7), 0 0 18px rgba(212, 175, 55, 0.2);
     }
 
     .avatar {
@@ -67,7 +65,7 @@
       border-radius: 50%;
       object-fit: cover;
       display: block;
-      background: #120f0a;
+      background: #000000;
     }
 
     h1 {
