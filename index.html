@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anass EL BAIDI | DIAMOND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-dark: #0a0907;
+      --bg-card: #16130e;
+      --bg-card-hover: #211c13;
+      --gold: #d4af37;
+      --gold-bright: #f3d06b;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --border-color: rgba(212, 175, 55, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at 50% 10%, rgba(212, 175, 55, 0.16) 0%, transparent 48%),
+        linear-gradient(160deg, #070605 0%, var(--bg-dark) 55%, #120f0a 100%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+      padding: 32px 22px;
+      border-radius: 24px;
+      background: rgba(18, 15, 11, 0.85);
+      border: 1px solid var(--border-color);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.65);
+    }
+
+    .avatar-wrapper {
+      width: 118px;
+      height: 118px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 3.5px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold), #785a14);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 18px rgba(212, 175, 55, 0.2);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: #120f0a;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+
+    .role-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold-bright);
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      text-decoration: none;
+      padding: 17px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border-color);
+      transition: all 0.2s ease;
+      font-weight: 600;
+      font-size: 0.98rem;
+      width: 100%;
+    }
+
+    .link-card:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+      border-color: var(--gold-bright);
+    }
+
+    .link-content {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-align: left;
+    }
+
+    .link-card i.icon {
+      font-size: 1.35rem;
+      width: 26px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .whatsapp i.icon  { color: #22c55e; }
+    .phone i.icon     { color: #38bdf8; }
+    .instagram i.icon { color: #f43f5e; }
+    .location i.icon  { color: var(--gold-bright); }
+    .vcard i.icon     { color: #f59e0b; }
+
+    .arrow {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      flex-shrink: 0;
+      margin-left: 8px;
+    }
+
+    .badge-pill {
+      font-size: 0.78rem;
+      color: var(--gold-bright);
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-left: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <div class="avatar-wrapper">
+      <!-- بدّل ./logo.png بالاسم الحقيقي لصورة اللوغو أو البروفايل فالمستودع -->
+      <img src="./logo.png" alt="DIAMOND - Anass EL BAIDI" class="avatar" />
+    </div>
+
+    <h1>Anass EL BAIDI</h1>
+    <div class="role-badge">
+      <i class="fas fa-gem"></i>
+      <span>DIAMOND • Or & Diamant</span>
+    </div>
+
+    <div class="links">
+      <a href="https://wa.me/212673252752" target="_blank" rel="noopener noreferrer" class="link-card whatsapp">
+        <div class="link-content">
+          <i class="fab fa-whatsapp icon"></i>
+          <span>Contacter sur WhatsApp</span>
+        </div>
+        <i class="fas fa-chevron-right arrow"></i>
+      </a>
+
+      <a href="tel:+212673252752" class="link-card phone">
+        <div class="link-content">
+          <i class="fas fa-phone icon"></i>
+          <span>Appeler directement</span>
+        </div>
+        <span class="badge-pill">06 73 25 27 52</span>
+      </a>
+
+      <!-- تحقق من رابط الإنستغرام الصحيح قبل النشر -->
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="link-card instagram">
+        <div class="link-content">
+          <i class="fab fa-instagram icon"></i>
+          <span>Compte Instagram</span>
+        </div>
+        <i class="fas fa-chevron-right arrow"></i>
+      </a>
+
+      <!-- تقدر تلصق هنا رابط Google Maps ديال Tanagra Mall Kenitra -->
+      <a href="https://www.google.com/maps/search/?api=1&query=Tanagra+Mall+Kenitra" target="_blank" rel="noopener noreferrer" class="link-card location">
+        <div class="link-content">
+          <i class="fas fa-location-dot icon"></i>
+          <span>Tanagra Mall, Kenitra</span>
+        </div>
+        <span class="badge-pill">N° 03</span>
+      </a>
+
+      <a href="./anass-el-baidi.vcf" download="anass-el-baidi.vcf" class="link-card vcard">
+        <div class="link-content">
+          <i class="fas fa-address-card icon"></i>
+          <span>Enregistrer le contact</span>
+        </div>
+        <span class="badge-pill">Fiche VCF</span>
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>
